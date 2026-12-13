@@ -15,7 +15,8 @@
     "test:integration": "vitest run src/test/App.flow",
     "test:e2e": "vitest run src/test/Journey.e2e",
     "coverage": "vitest run --coverage",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "repomix": "repomix"
   },
   "dependencies": {
     "@clerk/react": "^6.21.0",
@@ -35,6 +36,7 @@
     "@vitest/ui": "^5.1.2",
     "jsdom": "^31.2.0",
     "oxlint": "^1.94.0",
+    "repomix": "^1.19.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
