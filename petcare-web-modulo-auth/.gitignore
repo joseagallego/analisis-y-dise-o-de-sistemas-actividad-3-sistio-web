@@ -23,9 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
-# Permitir archivos de entorno (.env y .env.local no se ignoran)
-!.env
-!.env.*
+# Variables de entorno: cada quien crea la suya a partir de .env.example
+.env
+.env.*
+!.env.example
 
 coverage
 
