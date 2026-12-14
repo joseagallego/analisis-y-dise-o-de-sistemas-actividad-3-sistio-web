@@ -35,3 +35,5 @@ repomix.config.json
 repomix-*.xml
 repomix-*.txt
 repomix-*.md
+.vercel
+.env*
