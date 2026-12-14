@@ -29,11 +29,6 @@ dist-ssr
 
 coverage
 
-# Ignorados por decisión del equipo (no se suben al repo)
-/src/components/
-/src/App.tsx
-/src/main.tsx
-
 # Repomix (configuración y salidas generadas)
 repomix.config.json
 repomix-*.xml
